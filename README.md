@@ -51,3 +51,5 @@ argocd app sync beta-check
 - Metrics: https://grafana.fawkes.idp/d/beta-check
 - Logs: https://grafana.fawkes.idp/explore?ds=loki
 - Traces: https://grafana.fawkes.idp/explore?ds=tempo
+
+<!-- Rebuilt so the image is signed in the legacy cosign format that Kyverno 1.19 verifies. -->
